@@ -1,0 +1,8 @@
+bin/
+*.out
+*.html
+.env
+.DS_Store
+*.log
+.idea/
+.vscode/
